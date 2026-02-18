@@ -90,25 +90,26 @@ stellar_1/
 
 After clicking "Connect Freighter Wallet" and approving in Freighter, the app shows the connected account address and navigation changes to show the balance and a disconnect button.
 
-![Wallet Connected](screenshots/wallet-connected.png)
+
 
 ### 2. Balance Displayed
 
 The connected wallet's XLM balance is displayed in the account info card (large green text) and in the header. The balance updates automatically after transactions or funding.
+<img width="2878" height="1304" alt="Screenshot 2026-02-18 235828" src="https://github.com/user-attachments/assets/c4dac6b2-a55d-4cec-ab54-6327d6fab1c9" />
 
-![Balance Displayed](screenshots/balance-displayed.png)
 
 ### 3. Successful Testnet Transaction
 
 After filling in a recipient address and amount, clicking "Send Payment" triggers Freighter signing. On success, a toast notification shows the transaction hash.
+<img width="2814" height="1286" alt="Screenshot 2026-02-18 235716" src="https://github.com/user-attachments/assets/090ec873-a3a1-4986-9a66-d73db403bc5a" />
 
-![Successful Transaction](screenshots/transaction-success.png)
 
 ### 4. Transaction Result Shown to User
 
 The transaction result is displayed as a toast notification with the hash. The transaction also appears in the **Transaction History** section with amount, addresses, timestamp, and a link to view on Stellar Expert.
 
-![Transaction Result](screenshots/transaction-result.png)
+<img width="2846" height="1302" alt="image" src="https://github.com/user-attachments/assets/5edfa071-af0d-44d5-a724-832bb1efa25d" />
+
 
 > **Note:** To add your own screenshots, create a `screenshots/` folder in the project root and place your images there with the filenames shown above.
 
